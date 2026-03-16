@@ -1,0 +1,41 @@
+.button {
+    --button-background: var(--incall-controlbar-cells-default);
+
+    margin: 0;
+    border: none;
+    cursor: pointer;
+
+    display: flex;
+    height: 48px;
+    padding: 12px;
+    justify-content: center;
+    align-items: center;
+    gap: 2px;
+    border-radius: 8px;
+    color: white;
+    background: var(--button-background);
+
+    transition: outline .1s ease-in-out, background .1s ease-in;
+
+    &:focus-visible {
+        outline: 2px solid white;
+        outline-offset: 2px;
+        box-shadow: 0 0 0 4px rgba(0, 0, 0, 0.5);
+    }
+
+    &.hang_up {
+        --button-background: var(--incall-controlbar-cells-negative);
+    }
+
+    &:hover{
+        background: var(--incall-controlbar-cells-hover);
+    }
+}
+
+.hide_on_mobile {
+
+    @media (width <= 768px) {
+        display: none;
+    }
+
+}

@@ -1,0 +1,23 @@
+html,
+body {
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    height: 100vh;
+
+    font-family: Helvetica, sans-serif;
+    font-weight: 300;
+    letter-spacing: .3pt;
+
+    background: url(/woman-fullsize.jpg);
+    background-repeat: no-repeat;
+    background-position: center top;
+    background-size: auto 100%;
+    background-color: black;
+}
